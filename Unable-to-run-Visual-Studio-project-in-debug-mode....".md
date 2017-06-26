@@ -2,4 +2,8 @@ If EMET 4.1 or later is installed, it will prevent debugging any Microsoft Offic
 1.	Open “EMET GUI” from the start menu and click “Apps”
 2.	Uncheck everything under the listing for “EXCEL.EXE”
 
+<div style='float: center'>
+  <img style='width: 600px' src="ribbon.png"></img>
+</div>
+
 ![EMET](Images/ribbon.png)
