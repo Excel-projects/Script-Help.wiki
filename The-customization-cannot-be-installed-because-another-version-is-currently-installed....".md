@@ -2,7 +2,7 @@
 
 2.	Open “COM Add-ins” form by either
 
-Go to the Developer ribbon and click on the “COM Add-ins” button
+Going to the Developer ribbon and click on the “COM Add-ins” button
 
 <div style='float: center'>
   <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/ComAddInsButtonDeveloperRibbon.png"></img>
