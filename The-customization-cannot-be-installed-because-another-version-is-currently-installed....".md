@@ -8,4 +8,4 @@
   <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/ComAddIns.png"></img>
 </div>
 
-4.	Then you’ll need to uninstall and reinstall the Addin
+4.	Then you’ll need to uninstall and reinstall the Addin from "Programs and Features"
