@@ -11,7 +11,7 @@ Going to the Developer ribbon and click on the “COM Add-ins” button
 Or going to the "File" ribbon and click on the "Options" button. Then under “Add-Ins” select “COM Add-ins” and click “Go…”
 
 <div style='float: center'>
-  <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/ComAddInsButtonOptionsWindow.png"></img>
+  <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/ComAddInsButtonOptionsForm.png"></img>
 </div>
 
 3.	Select “Excel Addin Script Help” and click the button “Remove”
