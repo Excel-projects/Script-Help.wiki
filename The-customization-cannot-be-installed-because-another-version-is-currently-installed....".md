@@ -8,7 +8,7 @@ Going to the Developer ribbon and click on the “COM Add-ins” button
   <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/ComAddInsButtonDeveloperRibbon.png"></img>
 </div>
 
-Or Open Excel File | Options and under “Add-Ins” select “COM Add-ins” and click “Go…”
+Or going to the "File" ribbon and click on the "Options" button. Then under “Add-Ins” select “COM Add-ins” and click “Go…”
 
 <div style='float: center'>
   <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/ComAddInsButtonOptionsWindow.png"></img>
