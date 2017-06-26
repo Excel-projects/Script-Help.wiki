@@ -20,4 +20,4 @@ Or going to the "File" ribbon and click on the "Options" button. Then under “A
   <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/ComAddIns.png"></img>
 </div>
 
-3.	Then you’ll need to uninstall and reinstall the Addin from "Programs and Features"
+3.	Then you’ll need to uninstall the Addin from "Programs and Features"
