@@ -11,6 +11,5 @@ rundll32 dfshim CleanOnlineAppCache
 ```
 
 <div style='float: center'>
-  <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/
-CleanOnlineAppCache.png"></img>
+  <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/CleanOnlineAppCache.png"></img>
 </div>
