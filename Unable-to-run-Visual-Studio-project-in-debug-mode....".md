@@ -3,7 +3,7 @@ If EMET 4.1 or later is installed, it will prevent debugging any Microsoft Offic
 2.	Uncheck everything under the listing for “EXCEL.EXE”
 
 <div style='float: center'>
-  <img style='width: 600px' src="Images/ribbon.png"></img>
+  <img style='width: 600px' src="Images/Wiki/EMET.png"></img>
 </div>
 
 ![EMET](Images/ribbon.png)
