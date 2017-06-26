@@ -17,6 +17,7 @@ In the Visual Studio project properties select "Signing" click on "Select from F
 Navigate to C:\Windows\System32 and select the certificate file (*.pfx) 
 
 **To learn more about the used tools**
+
 Makecert
 
 http://msdn.microsoft.com/en-us/library/bfsktky3%28v=vs.80%29.aspx
