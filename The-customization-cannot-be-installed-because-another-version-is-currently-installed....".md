@@ -1,6 +1,6 @@
-1.	It means you have built the addin in debug on your machine and it is also installed from the deploy location.
+### This issue may be caused if you have built the addin in debug on your machine and it is also installed from the deploy location.
 
-2.	Open “COM Add-ins” form by either
+1.	Open “COM Add-ins” form by either
 
 Going to the Developer ribbon and click on the “COM Add-ins” button
 
@@ -14,10 +14,10 @@ Or going to the "File" ribbon and click on the "Options" button. Then under “A
   <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/ComAddInsButtonOptionsForm.png"></img>
 </div>
 
-3.	Select “Excel Addin Script Help” and click the button “Remove”
+2.	Select “Excel Addin Script Help” and click the button “Remove”
 
 <div style='float: center'>
   <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/ComAddIns.png"></img>
 </div>
 
-4.	Then you’ll need to uninstall and reinstall the Addin from "Programs and Features"
+3.	Then you’ll need to uninstall and reinstall the Addin from "Programs and Features"
