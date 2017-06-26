@@ -1,6 +1,18 @@
 1.	It means you have built the addin in debug on your machine and it is also installed from the deploy location.
 
-2.	Open Excel File | Options and under “Add-Ins” select “COM Add-ins” and click “Go…”
+2.	Open “COM Add-ins” form by either
+
+Go to the Developer ribbon and click on the “COM Add-ins” button
+
+<div style='float: center'>
+  <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/ComAddInsButtonDeveloperRibbon.png"></img>
+</div>
+
+Or Open Excel File | Options and under “Add-Ins” select “COM Add-ins” and click “Go…”
+
+<div style='float: center'>
+  <img style='width: 600px' src="https://github.com/aduguid/ScriptHelp/blob/master/Images/Wiki/ComAddInsButtonOptionsWindow.png"></img>
+</div>
 
 3.	Select “Excel Addin Script Help” and click the button “Remove”
 
