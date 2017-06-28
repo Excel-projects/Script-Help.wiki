@@ -1,7 +1,5 @@
 Welcome to the ScriptHelp wiki!
 
-## Resources
-
 ## Application Setup
 * [How to create a non-expiring certificate](How-to-create-a-non-expiring-certificate-in-Visual-Studio)
 
