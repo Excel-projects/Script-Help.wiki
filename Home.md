@@ -2,6 +2,7 @@ Welcome to the ScriptHelp wiki!
 
 ## Application Setup
 * [How to create a non-expiring certificate](How-to-create-a-non-expiring-certificate-in-Visual-Studio)
+* [How To Host A ClickOnce Installer On GitHub](https://refactorsaurusrex.com/post/2015/how-to-host-a-clickonce-installer-on-github/)
 
 ## Common Issues
 * [How to fix a System.Configuration error](How-to-fix-a-System.Configuration-error)
